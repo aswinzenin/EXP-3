@@ -39,12 +39,17 @@ switch2.
 •  Circuit is tested for all possible combination of switch positions.
 
 
-Direct connection: CIRCUIT DIAGRAM: 
-Tabulation:1
-	
-Cross connection: CIRCUIT DIAGRAM:
+Direct connection: CIRCUIT DIAGRAM: <img width="1006" height="391" alt="504651015-412ed66e-aa11-43f7-9b73-d3f792f28d3b" src="https://github.com/user-attachments/assets/c66ce367-775b-43cd-9aad-7754a7f82e0b" />
 
-Tabulation:2
+Tabulation:1<img width="1280" height="803" alt="504651152-2a46ee3f-d726-4272-9526-9d31e624ce48" src="https://github.com/user-attachments/assets/b86d3748-ebbe-4c6f-93bb-dc04757b334c" />
+
+	
+
+Cross connection: CIRCUIT DIAGRAM:
+<img width="925" height="344" alt="504651304-0364a4aa-c55c-485d-872e-da49731fe807" src="https://github.com/user-attachments/assets/6bf0bb0b-0016-4b4e-b582-0acf4df016d8" />
+
+Tabulation:2<img width="1280" height="796" alt="504651390-8f29571c-721e-4856-9bf4-9c7b4b5d5a8b" src="https://github.com/user-attachments/assets/837e68ca-e21a-4590-9ddc-5146b1ec8ae2" />
+
 
 RESULT:
 Thus the staircase wiring is connected and tested.
